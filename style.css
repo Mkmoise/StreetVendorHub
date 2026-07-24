@@ -712,7 +712,7 @@ body{
    FOOTER
 ========================== */
 
-/*.home-*/footer{
+.home-footer{
     background:#1f2937;
     color:white;
     text-align:center;
@@ -720,7 +720,7 @@ body{
     position: fixed;
 }
 
-/*.home-*/footer p{
+.home-footer p{
     margin:8px 0;
     }
 
@@ -869,12 +869,11 @@ body{
     background:#084298;
 }
 
-/* Footer */
+/*Footer */
 
-/*.vendor-footer{
+.vendor-footer{
     background:#1f2937;
     color:white;
     text-align:center;
     padding:30px;
     }
-*/
