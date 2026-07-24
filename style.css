@@ -167,7 +167,19 @@ body {
     text-align: center;
     margin-top: 20px;
 }
+/* this is a practice of nav*/
+.register-logo{
+    text-decoration: none;
+    text-align: center;
+    background: #0d6efd;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    
 
+}
 .register-link a {
     color: #0d6efd;
     text-decoration: none;
