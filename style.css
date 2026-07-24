@@ -272,3 +272,235 @@ body {
     color:#0d6efd;
     font-weight:bold;
 }
+
+
+
+
+
+
+
+/* =========================
+   HOME PAGE STYLES
+========================= */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+}
+
+/* Navigation Bar */
+
+.home-navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0d6efd;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.home-logo h2{
+    color:white;
+    margin:0;
+}
+
+.home-nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.home-nav-links li{
+    display:inline;
+}
+
+.home-nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.home-nav-links a:hover,
+.home-active{
+    color:#ffd43b;
+}
+
+/* Hero Section */
+
+.home-hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("../images/street-vendors.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.home-hero-content{
+    max-width:750px;
+}
+
+.home-hero-title{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.home-hero-text{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.home-button-group{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.home-primary-btn{
+    background:#0d6efd;
+    color:white;
+    padding:15px 35px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.home-primary-btn:hover{
+    background:#084298;
+}
+
+.home-secondary-btn{
+    background:white;
+    color:#0d6efd;
+    padding:15px 35px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.home-secondary-btn:hover{
+    background:#e9ecef;
+}
+
+/* About Section */
+
+.home-about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.home-about-title{
+    font-size:2.3rem;
+    color:#0d6efd;
+    margin-bottom:20px;
+}
+
+.home-about-text{
+    font-size:1.1rem;
+    line-height:1.8;
+    color:#555;
+}
+
+/* Services */
+
+.home-services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:70px 10%;
+}
+
+.home-service-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.home-service-box:hover{
+    transform:translateY(-10px);
+}
+
+.home-service-box h3{
+    color:#0d6efd;
+}
+
+/* Mission */
+
+.home-mission{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:70px 10%;
+}
+
+.home-mission h2{
+    margin-bottom:20px;
+}
+
+/* Call To Action */
+
+.home-call-action{
+    text-align:center;
+    padding:80px 10%;
+}
+
+.home-call-action h2{
+    color:#0d6efd;
+}
+
+.home-call-action p{
+    margin-bottom:30px;
+    color:#555;
+}
+
+/* Footer */
+
+.home-footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.home-navbar{
+    flex-direction:column;
+}
+
+.home-nav-links{
+    flex-direction:column;
+    text-align:center;
+    padding:20px 0;
+}
+
+.home-hero-title{
+    font-size:2rem;
+}
+
+.home-button-group{
+    flex-direction:column;
+    align-items:center;
+}
+
+.home-primary-btn,
+.home-secondary-btn{
+    width:220px;
+}
+
+}
