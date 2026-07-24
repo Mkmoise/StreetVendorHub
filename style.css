@@ -167,16 +167,6 @@ body {
     text-align: center;
     margin-top: 20px;
 }
-/* this is a practice of nav*/
-.register-logo{
-    text-decoration: none;
-    background: #0d6efd;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 40px;
-    
 
 }
 .register-link a {
@@ -282,6 +272,27 @@ body {
     text-decoration:none;
     color:#0d6efd;
     font-weight:bold;
+}
+
+/*TRIAL ON NAVIGATION BAR OF REGISTER*/
+.register-nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+.register-logo{
+    color: white;
+    margin: 0;
+}
+.register-navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0d6efd;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
 }
 
 
