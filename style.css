@@ -504,3 +504,186 @@ body{
 }
 
 }
+
+
+
+
+
+
+/* ==========================
+   ABOUT SECTION
+========================== */
+
+.home-about{
+    padding:80px 10%;
+    text-align:center;
+    background:#ffffff;
+}
+
+.home-about-title{
+    font-size:2.5rem;
+    color:#0d6efd;
+    margin-bottom:20px;
+}
+
+.home-about-text{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    color:#555;
+    font-size:1.1rem;
+}
+
+/* ==========================
+   MISSION
+========================== */
+
+.home-mission{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:80px 10%;
+}
+
+.home-mission-title{
+    font-size:2.3rem;
+    margin-bottom:20px;
+}
+
+.home-mission-text{
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+/* ==========================
+   SERVICES
+========================== */
+
+.home-services{
+    padding:80px 10%;
+    background:#f8f9fa;
+}
+
+.home-services-title{
+    text-align:center;
+    color:#0d6efd;
+    font-size:2.4rem;
+    margin-bottom:50px;
+}
+
+.home-services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.home-service-card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.home-service-card:hover{
+    transform:translateY(-12px);
+}
+
+.home-service-card h3{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+/* ==========================
+   FEATURES
+========================== */
+
+.home-features{
+    padding:80px 10%;
+    background:white;
+}
+
+.home-features-title{
+    text-align:center;
+    color:#0d6efd;
+    font-size:2.4rem;
+    margin-bottom:50px;
+}
+
+.home-features-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.home-feature-box{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.home-feature-box:hover{
+    background:#084298;
+    transform:scale(1.05);
+}
+
+/* ==========================
+   CALL TO ACTION
+========================== */
+
+.home-cta{
+    padding:90px 10%;
+    text-align:center;
+    background:#eef4ff;
+}
+
+.home-cta-title{
+    color:#0d6efd;
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.home-cta-text{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:35px;
+}
+
+.home-cta-btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.home-cta-btn:hover{
+    background:#084298;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.home-footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.home-footer p{
+    margin:8px 0;
+    }
