@@ -294,6 +294,19 @@ body {
     top:0;
     z-index:1000;
 }
+.register-nav-links li{
+    display: inline;
+}
+.register-nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+.register-nav-links a:hover,
+.register-active{
+    color:#ffd43b;
+}
 
 
 
