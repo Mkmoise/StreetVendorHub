@@ -722,3 +722,156 @@ body{
 .home-footer p{
     margin:8px 0;
     }
+
+
+
+/* ===========================
+   VENDORS PAGE
+===========================*/
+
+.vendor-navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0d6efd;
+    padding:15px 50px;
+}
+
+.vendor-logo h2{
+    color:white;
+}
+
+.vendor-nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.vendor-nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.vendor-nav-links a:hover,
+.vendor-active{
+    color:gold;
+}
+
+/* Hero */
+
+.vendor-hero{
+    text-align:center;
+    padding:80px 20px;
+    background:#eef4ff;
+}
+
+.vendor-title{
+    font-size:3rem;
+    color:#0d6efd;
+}
+
+.vendor-text{
+    color:#666;
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Search */
+
+.vendor-search{
+    text-align:center;
+    margin:40px;
+}
+
+.vendor-search-box{
+    width:60%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:30px;
+    font-size:16px;
+}
+
+/* Categories */
+
+.vendor-category{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:50px;
+}
+
+.vendor-category-btn{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.vendor-category-btn:hover{
+    background:#084298;
+}
+
+/* Vendor Cards */
+
+.vendor-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:40px 10%;
+}
+
+.vendor-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
+    text-align:center;
+}
+
+.vendor-card:hover{
+    transform:translateY(-10px);
+}
+
+.vendor-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.vendor-card h3{
+    color:#0d6efd;
+    margin-top:20px;
+}
+
+.vendor-card p{
+    padding:10px 20px;
+    color:#555;
+}
+
+.vendor-view-btn{
+    margin:20px;
+    padding:12px 25px;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.vendor-view-btn:hover{
+    background:#084298;
+}
+
+/* Footer */
+
+.vendor-footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:30px;
+    }
